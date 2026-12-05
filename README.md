@@ -20,20 +20,20 @@
 
 ## Готовые паки
 
-### `Tentacle` — Снайпер у костра (КПК-рамка `sunny zone`)
+### `Tentacle` — Снайпер с СВД у костра (временный)
 | Превью | Файл | Формат |
 | :---: | :--- | :--- |
-| <img src="Tentacle/tentacle_sniper_pda_avatar.png" width="180" /> | `Tentacle/tentacle_sniper_pda_avatar.png` | `512×512` PNG, КПК-рамка |
+| <img src="Tentacle/tentacle_svd_temp_avatar.png" width="180" /> | `Tentacle/tentacle_svd_temp_avatar.png` | `1024×1024` PNG |
 
 ### `Крош[MISERY]` — Булат с зелёными нарукавниками
-| Ремастер | Выброс | Силуэт | Концепт-арт | Баннер 16:9 |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="Krosh_MISERY/01_avatar_remaster_watchtower.jpg" width="150" /> | <img src="Krosh_MISERY/02_avatar_emission_storm.jpg" width="150" /> | <img src="Krosh_MISERY/03_avatar_silhouette_dusk.jpg" width="150" /> | <img src="Krosh_MISERY/04_avatar_concept_art.jpg" width="150" /> | <img src="Krosh_MISERY/05_banner_player_card_wide.jpg" width="220" /> |
+| Ремастер | Выброс | Силуэт | Баннер 16:9 |
+| :---: | :---: | :---: | :---: |
+| <img src="Krosh_MISERY/01_avatar_remaster_watchtower.jpg" width="160" /> | <img src="Krosh_MISERY/02_avatar_emission_storm.jpg" width="160" /> | <img src="Krosh_MISERY/03_avatar_silhouette_dusk.jpg" width="160" /> | <img src="Krosh_MISERY/05_banner_player_card_wide.jpg" width="240" /> |
 
 ### `Patron` — Оранжевый экзоскелет
-| Ремастер у костра | Крупный портрет | Концепт-арт |
-| :---: | :---: | :---: |
-| <img src="Patron/01_avatar_campfire_remaster.jpg" width="180" /> | <img src="Patron/02_avatar_portrait_closeup.jpg" width="180" /> | <img src="Patron/03_avatar_concept_art.jpg" width="180" /> |
+| Ремастер у костра | Черновик у костра |
+| :---: | :---: |
+| <img src="Patron/01_avatar_campfire_remaster.jpg" width="180" /> | <img src="Patron/03_avatar_concept_art.jpg" width="180" /> |
 
 ### `Гинеколог` — Костюм «Чистого Неба»
 | Ремастер у костра | Крупный портрет ЧН | Концепт-арт |

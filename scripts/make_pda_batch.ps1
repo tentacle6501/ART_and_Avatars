@@ -119,10 +119,10 @@ Add-Type -TypeDefinition $cs -ReferencedAssemblies System.Drawing
 New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 
 # 4:3 borderless crops (rw : rh = 4 : 3) with safe headroom above helmet/hood
-# Patron now uses Patron/03_avatar_concept_art.jpg (authentic Clear Sky exo helmet with 2 top vents, no fake neck hoses)
+# Patron uses Patron/01_avatar_campfire_remaster.jpg (photoreal, no cartoon outlines)
 $jobs = @(
     @{ Src = 'e:\ART_and_Avatars\Krosh_MISERY\01_avatar_remaster_watchtower.jpg'; Out = 'pda_krosh_bulat.png';        Rx = 0.14; Ry = 0.15; Rw = 0.72; Rh = 0.54; Label = 'Krosh[MISERY] (Bulat)' },
-    @{ Src = 'e:\ART_and_Avatars\Patron\03_avatar_concept_art.jpg';               Out = 'pda_patron_exo.png';         Rx = 0.24; Ry = 0.24; Rw = 0.56; Rh = 0.42; Label = 'Patron (Authentic Exo)' },
+    @{ Src = 'e:\ART_and_Avatars\Patron\01_avatar_campfire_remaster.jpg';         Out = 'pda_patron_exo.png';         Rx = 0.16; Ry = 0.05; Rw = 0.72; Rh = 0.54; Label = 'Patron (Exo)' },
     @{ Src = 'e:\ART_and_Avatars\Ginecolog\01_avatar_campfire_remaster.jpg';      Out = 'pda_ginecolog_cs.png';       Rx = 0.05; Ry = 0.26; Rw = 0.56; Rh = 0.42; Label = 'Ginecolog (Clear Sky)' },
     @{ Src = 'e:\ART_and_Avatars\Ginecolog\02_avatar_portrait_closeup.jpg';       Out = 'pda_ginecolog_closeup.png';  Rx = 0.04; Ry = 0.02; Rw = 0.92; Rh = 0.69; Label = 'Ginecolog (Closeup)' },
     @{ Src = 'e:\ART_and_Avatars\Tentacle\tentacle_svd_temp_avatar.png';          Out = 'pda_tentacle_svd.png';       Rx = 0.04; Ry = 0.04; Rw = 0.92; Rh = 0.69; Label = 'Tentacle (SVD)' },
