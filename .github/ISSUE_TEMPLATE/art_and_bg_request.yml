@@ -1,0 +1,39 @@
+name: "Запрос на фон, баннер или арт для сайта"
+description: "Заказать фон страницы, широкоформатный баннер карточки игрока (16:9), обложку события или UI-графику для tentacle.pink"
+title: "[Арт / Фон] Краткое описание"
+labels: ["art-request", "website"]
+body:
+  - type: dropdown
+    id: asset_type
+    attributes:
+      label: "Тип ассета"
+      options:
+        - "Фон страницы сайта (16:9 / Full HD)"
+        - "Баннер карточки игрока (16:9)"
+        - "Обложка события / турнира"
+        - "Элемент интерфейса КПК / иконка / рамка"
+        - "Другое"
+    validations:
+      required: true
+  - type: input
+    id: dimensions
+    attributes:
+      label: "Нужный размер / соотношение сторон и формат"
+      placeholder: "Например: 1920x1080 WebP, или 1200x400 PNG до 1 МБ"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: "Задача, локация, атмосфера и места под текст"
+      description: "Опишите, где на сайте будет использоваться картинка и какие зоны должны остаться чистыми под UI/текст."
+      placeholder: "Например: тёмный атмосферный фон для страницы /events, слева свободно под список встреч, локация Армейские склады, сумерки..."
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: "Исходные скриншоты из ЧН или референсы"
+      description: "Перетащите файлы или приложите ссылки."
+    validations:
+      required: false

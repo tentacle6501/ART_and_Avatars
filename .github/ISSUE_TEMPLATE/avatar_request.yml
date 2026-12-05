@@ -1,0 +1,42 @@
+name: "Запрос на аватарку игрока (КПК)"
+description: "Заказать обработку игрового скриншота S.T.A.L.K.E.R.: Clear Sky для аватарки в личном кабинете и карточке игрока"
+title: "[Аватар] Позывной игрока"
+labels: ["avatar", "player-card"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Требования
+        Аватарки делаются **строго на основе скриншотов из S.T.A.L.K.E.R.: Чистое Небо** (допускается ИИ-обработка и ремастер). Прикрепите 1–3 исходных скрина прямо в поле ниже.
+  - type: input
+    id: callsign
+    attributes:
+      label: "Позывной игрока (как в игре / на сайте)"
+      placeholder: "Например: Крош[MISERY]"
+    validations:
+      required: true
+  - type: input
+    id: gear
+    attributes:
+      label: "Броня / группировка / отличительные детали"
+      placeholder: "Например: Булат с зелёными нарукавниками, оранжевый экзоскелет, костюм ЧН"
+    validations:
+      required: true
+  - type: checkboxes
+    id: styles
+    attributes:
+      label: "Желаемые стили обработки"
+      options:
+        - label: "Фотореал-ремастер (чистый апскейл без HUD)"
+        - label: "Крупный портрет (Close-up для миниатюры 64×64)"
+        - label: "Атмосфера Зоны (Выброс / закат / костёр)"
+        - label: "Концепт-арт / живописная иллюстрация"
+        - label: "Добавить фирменную КПК-рамку sunny zone (#e8a03a)"
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Исходные скриншоты из S.T.A.L.K.E.R.: Clear Sky и пожелания"
+      description: "Перетащите скриншоты сюда или приложите ссылки. Укажите, кого именно нужно выделить, если на скрине несколько игроков."
+      placeholder: "Вставьте скриншоты и напишите пожелания по кадрированию или настроению..."
+    validations:
+      required: true
